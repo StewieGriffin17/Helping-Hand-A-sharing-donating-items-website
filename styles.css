@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", serif;
+}
+
+.vertical-line {
+    width: 1px;            
+    height: 15px;         
+    background-color: gray;  
+}
+
+.horizontal-line{           
+    height: 1px;         
+    background-color: lightgray;
+}
+
+.info img{
+    margin-right: 2px;
+}
+
+.btn-main{
+    background-color: #D14339;
+    padding:10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+.btn-main:hover{
+    background-color: crimson;
+}
+
+.btn-secondary {
+    background-color: #508AA8; /* Primary blue color */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #9DD1F1; /* Lighter blue color for hover */
+}
+
+  /* Genre section start */
+.genre{
+    margin-top: -100px;
+    display: flex;
+    justify-content: space-around;
+}
+.genre-card-1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.genre-card-2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.genre-card-3{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card:hover{
+    border-radius: 50px;
+    border: 1px solid #D14339;
+    transform: scale(1.1);
+    padding: 0px 60px;
+}
+/* Genre section stop */
+
+.side 
+{
+    background-color: rgba(0, 0, 0, 0.966);
+    display: flex;
+    text-align: center;
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+.side .left
+{
+    width:50%;
+    float: left;
+}
+.side .left img
+{
+    float: left;
+    width:100%;
+}
+.side .right
+{
+    background-color: rgba(0, 0, 0, 0.966);
+    width:50%;
+    float:right;
+}
+.side .right h2
+{
+    margin-top: 8%;
+    font-size: 250%;
+}
+.side .right p
+{
+    margin-left: 15%;
+    width: 70%;
+    font-size: 147%;
+    margin-top: 6%;
+}
+.side .right .side_btn
+{
+    margin-top:4%;
+}
+.side .right .side_btn a
+{
+    text-decoration: none;
+    font-size: large;
+    margin:32%;
+    padding: 10px 20px;
+    font-weight: bold;
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+    border: 4px double whitesmoke;
+    transition: 0.5s;
+}
+.side .right .side_btn a:hover
+{
+    background-color: #D14339;
+    color: black;
+    font-weight:bolder;
+    border: none;
+    border: 4px solid #D14339;
+    transition:0.5s;
+}
+.service{
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0 .7em;
+    padding: 18px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border: 0;
+    border-radius: 0;
+}
+

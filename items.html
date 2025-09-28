@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands</title>
+    <link rel="icon" type="image/x-icon" href="/assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">  
+     
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Upper Header Part -->
+    <section class="flex justify-between py-5 px-12">
+        <div class="social-media flex gap-2">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACo0lEQVR4nMVUz2sTURAO/rj681BFKiKeRUjanUkja2a2aXu3BxHFi4paD+rBQ8VqqlCprV71JOJF/wnRqggGd2Zb9GKpqPXXQfFQPbbMJtmmSXZNg+CDB/vmvf2+b+bN91Kp/z0WR1JrpvOYFc85pYxXbdq3xWyvbeCSl94ojNeF8YswPFWGm8pwLpyEE0o4Vd7Day/7uzesClzJGVCCeSGcDMjpiDs343ZtE8ZbyvjJz2cLLYEHjCeE4V1Azt5WBfm92X1CMKte9vhflVfA41V7PTsDhsMmRPN4SD3kKBuC2dhMrOaWapJyYbxhdVfCh1Y+IbwnjB9rMzGMpncSXijhZCx4Ho8o4bM33LU1yqYAW2oJyjhwWwhGV/z8aHBwrRJ8TiqNEk4FHrgVkKPC+FUZF+sJSn37t1uDrGhh/wD0GEAcuA1l+GnqS+n0emH4MV3IdKZihmUacBajQNlEMJ5MgL8jhQzvE88STvgEJ2sCUBR2ztcfNBUB4UWbVQJTrgTfq/GAYKj+PyG8YI6vCcCoObRRiTMsDE+EYcwcu+xwW8OYMtwXgleN2ZrbobislGDIWrAZgZIznFCKg0L4oAnBuDKejgL2cDW75DIBzAtjSQhelMU4HeE6jOEHZbzUUCKG5+r1wIo2NQP5BDtqD/quuyng3G6bSrgQiilkOkO3V+L1pjIMa3nDrFMLRbv9hHIsRAQEb+PO2eMnBCMNG+bK8Knwspl2CXyCbjOeZR7DDv3KOOe7zq7VEgRWRsa5gJzeuOwqQM4xO2gX3yqBeE7OzGdPSCJ4DcmAdYgQ3DFlcQQzLuwRgrshuId9LYFHKedym5XxihJ8U4LXwvCnSqCEv4RBrFuE4HJszVsZ1m528Up4xtYVJ5+12GPXXdc28L8aS8L6hSmemuYhAAAAAElFTkSuQmCC" alt="facebook-new">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC0lEQVR4nMWVz2sTURDHnz/xB4LWIoLgwZuCiqxlZzaB18xsCoKgIjl6EMSbF8/GXrzXs0cPLSiioOLBg3hRxODObJcqqFQL0lz9CyqTNJB2Y2iSDf3Cu8y+9/3szs7Mc247lHh/OC2Xjwyy7Exf03fe7xaC+8LYVIZfQvBzkNU6w9gUxrp55QBCMKsEL7MZmBj2y7MZmFCCVwbJAxibo5h3tMRTR4Vx1XXLjIVwxRUkIVzZ8LINH0xaDjds4ui6EL7trJTCas6I8YIwzDcuBwe64+Zlnn0BWe3MXiX4IowPEoJrQvC7+1BCcEIYfkgcljeDtwQwLcbhaSX4k8Wlk+0Kg+cW/wCwXxk/SQVv9ErRlgHtNMAdS1GrjBneK8EtAxmw1/6BAWvO7VDCN8Lh3ZTLp5TwrzIsWLwQgEmqeMwqY7FSOp9U8KYQfG4EwR5XFMCkjPeEMF32fp8wPLXGdEUBNIazyrgsBC+Ecc6aqTUapsNwZEDmp44L43eNkaV67qAwfFMKL6UMscW/RtGhoQFWjkLwMWW83YmlcXTR9q6PhDkheDQUYG3W7VTCZ9Zomw0s/1aqyTSUbO6khFcHBihHV4ThYa9ytJ5QhsedMWJla53/X8DYh12R47rhg8ncuF4H1O2ysJ83rPlS68fDa+uZ3MP2rMG60Ue4MlfN/Emttqvvm4zl0h+X/gFkKZmMrQucnAAAAABJRU5ErkJggg==" alt="twitterx--v1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACAElEQVR4nM1Vy04UURCdDaArHq5ZCRu2raGK6aSHqg4hYc0vsBB+gThqYjQK7lyJkYRI+ARw72rC3JppWJAIe37BjTkXOtPTPT0vjVrJTfpx76mqU3VPVSr/ws7j5cWW0I4Jv3ZKb/ot7MHeJKKFgcDJGs2Z8IkT+mFK70x4u6W81W9hjym9N+FrUzpuheFsObjyhVPebQTBxKhZN4JgAmdNKenpxEeuvFv5TXNCz53S1wLnoGWcyG+i6IEJf2zGvIH3ZHNp0pRvumpyX9C9fkDNKJpx8XLYrFEVz+n39tqTeVP6acqfOlnwvik/66Sl/BbF6gV8qU8fmfChCd2a0qlfQrdO+Avqljq5Wl+fygaMDus4EN5HR/QCd8KXplwHFV20KL9AU6ROsgYsYA504CNXrpfRZkIvndLnsRyAZ1CRjTxv34keYk8jDqZHdoCCOuWzMvDM2W8o/OgZ1Kg6rIP2Kq/8fxTB0IrolkqJOaFXJnSQ/z60g1Sf0C3ZTBC5B1e+6KU7RQd9LlorDGfRiv5yKZ9h+UsndFCmnIWLNoxUNOJg2stEjap5zvPmlD90SQWEaVyxy1sqdu3VlcddPzAs/oRcm3LdCR8VfoBPDAvo+TiZJHeR14GRVduCEwwLpOg7S2hn0Mj0Bb2TZ5w5KgXPGvjzs3bIoY+CFjj/W/YLAcmEXNR0mnYAAAAASUVORK5CYII=" alt="instagram-new--v1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC0lEQVR4nO1UTYhOYRS+8rtgJ0XKUo2Vvsx3njtx557nyuRnoXyKZCMKWUh+kppJCIUsiKwk1JSsyIIkKzUz95zblLAYoeSnLJQtvZ8Z5vrmm9T3LWYxT73d9557zvPce857nyiaxpTC0ySZladdK4zYaJQDrjhjxCVTue6UW0b0j64bIWaK86bS61m8O9QMaWdHU/I8wwYjPhrhRrlviotOOVgQe3KNdxSKmlF6cpXNYR/iTuxz4oQT14x4WK9XeTycJPNL5C/jeIEpvlp3tdpKB1739Mw1yh1XOVl64CnWOOVJ1AbkGqcNXEbZGXrarMiIUwPrVi/+HwFPOpca8b4cpBx2oq9pEeWtq3x2leMjSTJvMoGfUTTDiR/hOo4AfUFkUoE0Xu4ql8M+fHGJ4N98lU+lQRtxzhX7JxMYSCoLR3NXGuWZK54XabUyUb4RbwazeElrAsSLgjEmzseIrcWivwIqvYXiaNtaRPk2XOuYM04Ah4w43Y4h99dqM43yvUyQYpsr7rXjmA6mWOaKV6XgELEqDCZqAyyFusqjhl/ciS/BsFohH6hUZjvlrmU41vCwyCQxxTsjBkNScNJgZnkmW12xpaBkY8tUNtXNT2WXqxwxlStGeeDEB1PcDi/cdEDBcos0Xm9ZdW/ovSsu1O1acfOPXf++v2qUs2Hwnsn2vFu6xo7yNKYWfgFKix4c666nRwAAAABJRU5ErkJggg==" alt="youtube-play--v1">
+        </div>
+
+        <div class="info flex gap-3 items-center text-gray-400">
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACXUlEQVR4nK1VW2tTQRA+KlYQBcULPlTFCwjFy0OaZuYkcDwzp1JE+1Li7U2wIPjiBcQLWqv4JChivSBeHlQqvmv/gaBGz0waG6gg1ooi/ojKpE2bGDWbNh8szM5+O9/M7rDreQ740JVZpREckgjP2DA7FyRWenNFIUqvE8JnSvBdGB8L4wUhuDhl/1CGJ8O72tfOKvhwiL4wjivB8UK2raVGPNvWIpw6KYRf8+xjY5kHsNmCm0g9brwT0pNcf5OzgBIOxSEedufDEWF46UTOU2q7EI5M9Hnzq4KEqW5heFQaBHsr14wrBEXpxK0u2ZxTxv4qH2O/Mr6JI9gnnNqvBG+V8VIlRwiuWIe5CDwUwgOVnaQMXwpBsKTsK/r+UiEY06CjdaZCPKiMDxwE8Lmw3zOzMdWtDIM1PIZBW5uugP2ev/FqIAS3leFEeT4cpncoQTzhefPKPrOFQey+ZvbhKWG85VLBMWEYqAymhEPCeCOfySy3oQQ3hfFVdUV4TwiO1hcI/S3C+KnSV7QzZxhQxm82LFPzVVVEMJbnzMa6AlPZfNQItjmR7a1iTNoxuvLtHvqU4ZorXwnvOLXotEAnrlaCn3EQLHPiMv4a4eQKZ4FSVox3heFsXQHGq0J4vaHgJYGgo9We5EKQXDMXzv+zI+gTgvv/XsenSnDamy1yexKLlXA0Jj/8cy0f+ruVoTDa1bVo1gKlQJHfroSfKy/cbPNZe3rNgBJctkewPJ/8RlPnvWYhl0gsFIJ39glp5PcKwesX2eyCpgkYpLNjw9QzMf4+xPVNDV6GnXmj5/4bTWkU8KPp26sAAAAASUVORK5CYII=" alt="marker--v1">
+                <h2>8/E, Shibli Mension, Modhubagh, Dhaka</h2>
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACD0lEQVR4nL2Vu2sUcRDHV8VXYXyEWBoM2lgocuZuZrOw7MxeWATLa0StYu+rsBPjmQQiKEEbtRCsDKSMYJkmBo13M5tV8a0YG/+JyJzZuGgiZndxYIvf8GM+O9/5zYzj/G8TxqPCeH0hGDhSfvAATwvjVyG4JgRfkkHYU1pwZTivBAtSr+7vwBibyvCwlODtwB1UwjetyOtJfUnj0JYOkOBEYYBpLly78Lu/xdhvUs2HlZ2FAEowJAR314DfVMarhQAvAuxVgu/zlcrmPwAEd4TwYiFAJxDDtIZwMutrhbWDyrhYWCKzOHSPCeO7T76/7RcUJ1erTW4TxnvKMJ6eNXTPCsHTt1G0tRTAXFTtUsKPMUO4AiGcUMKpyUZjUykQe5qme9pwS1ecjUr4SBnvLznOhlIgwnBGGZJX3N9tZ5NIGZ4YpLRMJMTLQvDcZFuBWCaEU2lN2r6/SwK8pATDuV6aEowKw8xr192RkWvCCm+9oQTfhOG2MNxShs9x4B5fF8A0F4YxJXiWyrUMHrJsEh8OpL42QdVkFcIHseftXrdcypDE7PX97d6yjCM2v2KqHc5ReFzMPuG172LTPidXtxN8UIYbswDbV73DXp8trdwbcS6qdlnHC8N7m13ZASl13KuML9vknsoV3Mn+6c/Z9dimsI16m1m2tJTgXOHgWUvCgX2dfcLYjKlWLzX4v9gPEWDyJYVvVBQAAAAASUVORK5CYII=" alt="phone--v1">
+                <h2>01608602494</h2>
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACGElEQVR4nK1WS27UQBBtsgyw4RNY8luziYKrTIRxlZ0gxAEQnwNkwg1YRIiINUpglJsEcoaI6e6xYJ2EzwE4wKDncSZOxjO2h5TUGk919Xvu19VvxpgWMTDmAoY5r8iipZte6I1V3nPKP63SXww8O6WvTngdNa2Bf4ThZSf8wQn9tsrbXin5rktXj+fx7CVIrdKnomYzi6JLjcD7cXjXKWVOeKsMivAJRS7mR+XcfrR4rSDqe12+UwtuhQ+t8POqeSfBW4zKuYRe5GvTB7cny6KUTQKvI0B4pZdW2FfKNdSctyYtbkIwrOGuFXp/KolOwGGd1Xx8cT3BtyfL14HlJbgxShatuD1tYVMChBX67JQ7JwnlPbTieRH04nDFCX0pExxlK3Sl9s2UPmLU1eWtK3yYfxlsmDnczjoL8BKkTnmAUbdbYOWYG2auMYFNgrURQRw+bUzQRKJ+zOHQf7hTBz4mEQLGBQmqinuP6SHA8Wkahk141QnvnhAIr8NPzhZmEd1zQr/agBd4XUg6SuBS4HJga+XC/WeL8yBpA25TXsgdNuWF0xPKm1W7aBtOeccpvxubgEHBcuGKZsawMb+2ys6m9y9WFsDPcfqzkPQkfGWFDnpRcGtqYUHicVAwrkaaK+/gzWvBy3LBcq3yHxDBW8oNAOKiFbs4UGg+UZapu0F3KXfQ07iMxz/6eM5zSbA21i3/E7P8bfkHWZc3ovkQUf0AAAAASUVORK5CYII=" alt="clock--v1">
+                <h2>All Day</h2>
+            </div>
+        </div>
+    </section>
+
+    <div class="horizontal-line mx-12"></div>
+
+    <!-- Lower Header Part -->
+    <section class="py-5 px-12 flex justify-between text-gray-500 mb-0">
+        <div class="w-20">
+            <img src="/assets/logo.png" alt="">
+        </div>
+        <div>
+            <ul class="menu menu-horizontal text-xl gap-10">
+                <li><a href="home.html">Home</a></li> 
+                <li><a href="dashboard.php">Dashboard</a></li>
+                <li><a>Category</a></li>
+                <li><a>About</a></li>
+                <li><a>Contact</a></li>
+              </ul>
+        </div>
+        <div>
+            <button class="btn-main">Log Out</button>
+        </div>
+    </section>
+    
+    <!------------------------------------------------------------------->
+    <div id="items-container" class="container mx-auto flex mb-10 flex-wrap justify-between gap-10">
+        <!-- Items will be dynamically loaded here -->
+    </div>
+    
+    <script>
+        fetch('fetch_items.php')
+        .then(response => response.json())
+        .then(items => {
+            const container = document.getElementById('items-container');
+    
+            items.forEach(item => {
+                const itemDiv = document.createElement('div');
+                itemDiv.classList.add('max-w-[450px]', 'service', 'grid', 'gap-5', 'rounded-lg', 'p-[30px]');
+    
+                const img = document.createElement('img');
+                img.src = item.image_url;
+                img.alt = item.item_name;
+                img.classList.add('rounded-md');
+                img.style.width = '150px';  // Set the width of the image
+                img.style.height = '150px'; // Set the height of the image
+                img.style.objectFit = 'cover'; // Optional: ensures the image fills the box without distortion
+    
+    
+                const title = document.createElement('h3');
+                title.classList.add('text-black', 'font-medium', 'text-3xl', 'mb-5');
+                title.innerText = item.item_name;
+    
+                const description = document.createElement('p');
+                description.classList.add('text-black', 'font-medium', 'text-[15px]');
+                description.innerText = item.description;
+    
+                const price = document.createElement('p');
+                price.classList.add('text-black', 'font-medium');
+                price.innerText = `Price: $${item.price}`;
+    
+                const status = document.createElement('p');
+                status.classList.add('text-black', 'font-medium');
+                status.innerText = `Status: ${item.status.charAt(0).toUpperCase() + item.status.slice(1)}`;
+    
+                // Create the "View" button
+                const viewButton = document.createElement('button');
+                viewButton.classList.add('btn', 'btn-primary');  // Add classes for styling (e.g., Tailwind CSS)
+                viewButton.innerText = 'View';
+    
+                viewButton.addEventListener('click', () => {
+                const ownerContact = item.owner_contact ? item.owner_contact : 'Contact info not available';
+                const location = item.location ? item.location : 'Location not available';
+                const Address = item.address ? item.address : 'Address not available';
+                
+                alert(`View more details for ${item.item_name}\n\nOwner Contact: ${ownerContact}\nLocation: ${location}\nAddress: ${Address}`);
+                 });
+    
+                itemDiv.appendChild(img);
+                itemDiv.appendChild(title);
+                itemDiv.appendChild(description);
+                itemDiv.appendChild(price);
+                itemDiv.appendChild(status);
+                itemDiv.appendChild(viewButton);
+    
+                container.appendChild(itemDiv);
+            });
+        })
+        .catch(error => {
+            console.error('Error fetching items:', error);
+        });
+    </script>
+    
+</body>
+</html>

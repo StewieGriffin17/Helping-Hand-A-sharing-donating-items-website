@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands</title>
+    <link rel="icon" type="image/x-icon" href="/assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">  
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Upper Header Part -->
+    <section class="flex justify-between py-5 px-12">
+        <div class="social-media flex gap-2">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACo0lEQVR4nMVUz2sTURAO/rj681BFKiKeRUjanUkja2a2aXu3BxHFi4paD+rBQ8VqqlCprV71JOJF/wnRqggGd2Zb9GKpqPXXQfFQPbbMJtmmSXZNg+CDB/vmvf2+b+bN91Kp/z0WR1JrpvOYFc85pYxXbdq3xWyvbeCSl94ojNeF8YswPFWGm8pwLpyEE0o4Vd7Day/7uzesClzJGVCCeSGcDMjpiDs343ZtE8ZbyvjJz2cLLYEHjCeE4V1Azt5WBfm92X1CMKte9vhflVfA41V7PTsDhsMmRPN4SD3kKBuC2dhMrOaWapJyYbxhdVfCh1Y+IbwnjB9rMzGMpncSXijhZCx4Ho8o4bM33LU1yqYAW2oJyjhwWwhGV/z8aHBwrRJ8TiqNEk4FHrgVkKPC+FUZF+sJSn37t1uDrGhh/wD0GEAcuA1l+GnqS+n0emH4MV3IdKZihmUacBajQNlEMJ5MgL8jhQzvE88STvgEJ2sCUBR2ztcfNBUB4UWbVQJTrgTfq/GAYKj+PyG8YI6vCcCoObRRiTMsDE+EYcwcu+xwW8OYMtwXgleN2ZrbobislGDIWrAZgZIznFCKg0L4oAnBuDKejgL2cDW75DIBzAtjSQhelMU4HeE6jOEHZbzUUCKG5+r1wIo2NQP5BDtqD/quuyng3G6bSrgQiilkOkO3V+L1pjIMa3nDrFMLRbv9hHIsRAQEb+PO2eMnBCMNG+bK8Knwspl2CXyCbjOeZR7DDv3KOOe7zq7VEgRWRsa5gJzeuOwqQM4xO2gX3yqBeE7OzGdPSCJ4DcmAdYgQ3DFlcQQzLuwRgrshuId9LYFHKedym5XxihJ8U4LXwvCnSqCEv4RBrFuE4HJszVsZ1m528Up4xtYVJ5+12GPXXdc28L8aS8L6hSmemuYhAAAAAElFTkSuQmCC" alt="facebook-new">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC0lEQVR4nMWVz2sTURDHnz/xB4LWIoLgwZuCiqxlZzaB18xsCoKgIjl6EMSbF8/GXrzXs0cPLSiioOLBg3hRxODObJcqqFQL0lz9CyqTNJB2Y2iSDf3Cu8y+9/3szs7Mc247lHh/OC2Xjwyy7Exf03fe7xaC+8LYVIZfQvBzkNU6w9gUxrp55QBCMKsEL7MZmBj2y7MZmFCCVwbJAxibo5h3tMRTR4Vx1XXLjIVwxRUkIVzZ8LINH0xaDjds4ui6EL7trJTCas6I8YIwzDcuBwe64+Zlnn0BWe3MXiX4IowPEoJrQvC7+1BCcEIYfkgcljeDtwQwLcbhaSX4k8Wlk+0Kg+cW/wCwXxk/SQVv9ErRlgHtNMAdS1GrjBneK8EtAxmw1/6BAWvO7VDCN8Lh3ZTLp5TwrzIsWLwQgEmqeMwqY7FSOp9U8KYQfG4EwR5XFMCkjPeEMF32fp8wPLXGdEUBNIazyrgsBC+Ecc6aqTUapsNwZEDmp44L43eNkaV67qAwfFMKL6UMscW/RtGhoQFWjkLwMWW83YmlcXTR9q6PhDkheDQUYG3W7VTCZ9Zomw0s/1aqyTSUbO6khFcHBihHV4ThYa9ytJ5QhsedMWJla53/X8DYh12R47rhg8ncuF4H1O2ysJ83rPlS68fDa+uZ3MP2rMG60Ue4MlfN/Emttqvvm4zl0h+X/gFkKZmMrQucnAAAAABJRU5ErkJggg==" alt="twitterx--v1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACAElEQVR4nM1Vy04UURCdDaArHq5ZCRu2raGK6aSHqg4hYc0vsBB+gThqYjQK7lyJkYRI+ARw72rC3JppWJAIe37BjTkXOtPTPT0vjVrJTfpx76mqU3VPVSr/ws7j5cWW0I4Jv3ZKb/ot7MHeJKKFgcDJGs2Z8IkT+mFK70x4u6W81W9hjym9N+FrUzpuheFsObjyhVPebQTBxKhZN4JgAmdNKenpxEeuvFv5TXNCz53S1wLnoGWcyG+i6IEJf2zGvIH3ZHNp0pRvumpyX9C9fkDNKJpx8XLYrFEVz+n39tqTeVP6acqfOlnwvik/66Sl/BbF6gV8qU8fmfChCd2a0qlfQrdO+Avqljq5Wl+fygaMDus4EN5HR/QCd8KXplwHFV20KL9AU6ROsgYsYA504CNXrpfRZkIvndLnsRyAZ1CRjTxv34keYk8jDqZHdoCCOuWzMvDM2W8o/OgZ1Kg6rIP2Kq/8fxTB0IrolkqJOaFXJnSQ/z60g1Sf0C3ZTBC5B1e+6KU7RQd9LlorDGfRiv5yKZ9h+UsndFCmnIWLNoxUNOJg2stEjap5zvPmlD90SQWEaVyxy1sqdu3VlcddPzAs/oRcm3LdCR8VfoBPDAvo+TiZJHeR14GRVduCEwwLpOg7S2hn0Mj0Bb2TZ5w5KgXPGvjzs3bIoY+CFjj/W/YLAcmEXNR0mnYAAAAASUVORK5CYII=" alt="instagram-new--v1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACC0lEQVR4nO1UTYhOYRS+8rtgJ0XKUo2Vvsx3njtx557nyuRnoXyKZCMKWUh+kppJCIUsiKwk1JSsyIIkKzUz95zblLAYoeSnLJQtvZ8Z5vrmm9T3LWYxT73d9557zvPce857nyiaxpTC0ySZladdK4zYaJQDrjhjxCVTue6UW0b0j64bIWaK86bS61m8O9QMaWdHU/I8wwYjPhrhRrlviotOOVgQe3KNdxSKmlF6cpXNYR/iTuxz4oQT14x4WK9XeTycJPNL5C/jeIEpvlp3tdpKB1739Mw1yh1XOVl64CnWOOVJ1AbkGqcNXEbZGXrarMiIUwPrVi/+HwFPOpca8b4cpBx2oq9pEeWtq3x2leMjSTJvMoGfUTTDiR/hOo4AfUFkUoE0Xu4ql8M+fHGJ4N98lU+lQRtxzhX7JxMYSCoLR3NXGuWZK54XabUyUb4RbwazeElrAsSLgjEmzseIrcWivwIqvYXiaNtaRPk2XOuYM04Ah4w43Y4h99dqM43yvUyQYpsr7rXjmA6mWOaKV6XgELEqDCZqAyyFusqjhl/ciS/BsFohH6hUZjvlrmU41vCwyCQxxTsjBkNScNJgZnkmW12xpaBkY8tUNtXNT2WXqxwxlStGeeDEB1PcDi/cdEDBcos0Xm9ZdW/ovSsu1O1acfOPXf++v2qUs2Hwnsn2vFu6xo7yNKYWfgFKix4c666nRwAAAABJRU5ErkJggg==" alt="youtube-play--v1">
+        </div>
+
+        <div class="info flex gap-3 items-center text-gray-400">
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACXUlEQVR4nK1VW2tTQRA+KlYQBcULPlTFCwjFy0OaZuYkcDwzp1JE+1Li7U2wIPjiBcQLWqv4JChivSBeHlQqvmv/gaBGz0waG6gg1ooi/ojKpE2bGDWbNh8szM5+O9/M7rDreQ740JVZpREckgjP2DA7FyRWenNFIUqvE8JnSvBdGB8L4wUhuDhl/1CGJ8O72tfOKvhwiL4wjivB8UK2raVGPNvWIpw6KYRf8+xjY5kHsNmCm0g9brwT0pNcf5OzgBIOxSEedufDEWF46UTOU2q7EI5M9Hnzq4KEqW5heFQaBHsr14wrBEXpxK0u2ZxTxv4qH2O/Mr6JI9gnnNqvBG+V8VIlRwiuWIe5CDwUwgOVnaQMXwpBsKTsK/r+UiEY06CjdaZCPKiMDxwE8Lmw3zOzMdWtDIM1PIZBW5uugP2ev/FqIAS3leFEeT4cpncoQTzhefPKPrOFQey+ZvbhKWG85VLBMWEYqAymhEPCeCOfySy3oQQ3hfFVdUV4TwiO1hcI/S3C+KnSV7QzZxhQxm82LFPzVVVEMJbnzMa6AlPZfNQItjmR7a1iTNoxuvLtHvqU4ZorXwnvOLXotEAnrlaCn3EQLHPiMv4a4eQKZ4FSVox3heFsXQHGq0J4vaHgJYGgo9We5EKQXDMXzv+zI+gTgvv/XsenSnDamy1yexKLlXA0Jj/8cy0f+ruVoTDa1bVo1gKlQJHfroSfKy/cbPNZe3rNgBJctkewPJ/8RlPnvWYhl0gsFIJ39glp5PcKwesX2eyCpgkYpLNjw9QzMf4+xPVNDV6GnXmj5/4bTWkU8KPp26sAAAAASUVORK5CYII=" alt="marker--v1">
+                <h2>8/E, Shibli Mension, Modhubagh, Dhaka</h2>
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACD0lEQVR4nL2Vu2sUcRDHV8VXYXyEWBoM2lgocuZuZrOw7MxeWATLa0StYu+rsBPjmQQiKEEbtRCsDKSMYJkmBo13M5tV8a0YG/+JyJzZuGgiZndxYIvf8GM+O9/5zYzj/G8TxqPCeH0hGDhSfvAATwvjVyG4JgRfkkHYU1pwZTivBAtSr+7vwBibyvCwlODtwB1UwjetyOtJfUnj0JYOkOBEYYBpLly78Lu/xdhvUs2HlZ2FAEowJAR314DfVMarhQAvAuxVgu/zlcrmPwAEd4TwYiFAJxDDtIZwMutrhbWDyrhYWCKzOHSPCeO7T76/7RcUJ1erTW4TxnvKMJ6eNXTPCsHTt1G0tRTAXFTtUsKPMUO4AiGcUMKpyUZjUykQe5qme9pwS1ecjUr4SBnvLznOhlIgwnBGGZJX3N9tZ5NIGZ4YpLRMJMTLQvDcZFuBWCaEU2lN2r6/SwK8pATDuV6aEowKw8xr192RkWvCCm+9oQTfhOG2MNxShs9x4B5fF8A0F4YxJXiWyrUMHrJsEh8OpL42QdVkFcIHseftXrdcypDE7PX97d6yjCM2v2KqHc5ReFzMPuG172LTPidXtxN8UIYbswDbV73DXp8trdwbcS6qdlnHC8N7m13ZASl13KuML9vknsoV3Mn+6c/Z9dimsI16m1m2tJTgXOHgWUvCgX2dfcLYjKlWLzX4v9gPEWDyJYVvVBQAAAAASUVORK5CYII=" alt="phone--v1">
+                <h2>01608602494</h2>
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="flex">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAACGElEQVR4nK1WS27UQBBtsgyw4RNY8luziYKrTIRxlZ0gxAEQnwNkwg1YRIiINUpglJsEcoaI6e6xYJ2EzwE4wKDncSZOxjO2h5TUGk919Xvu19VvxpgWMTDmAoY5r8iipZte6I1V3nPKP63SXww8O6WvTngdNa2Bf4ThZSf8wQn9tsrbXin5rktXj+fx7CVIrdKnomYzi6JLjcD7cXjXKWVOeKsMivAJRS7mR+XcfrR4rSDqe12+UwtuhQ+t8POqeSfBW4zKuYRe5GvTB7cny6KUTQKvI0B4pZdW2FfKNdSctyYtbkIwrOGuFXp/KolOwGGd1Xx8cT3BtyfL14HlJbgxShatuD1tYVMChBX67JQ7JwnlPbTieRH04nDFCX0pExxlK3Sl9s2UPmLU1eWtK3yYfxlsmDnczjoL8BKkTnmAUbdbYOWYG2auMYFNgrURQRw+bUzQRKJ+zOHQf7hTBz4mEQLGBQmqinuP6SHA8Wkahk141QnvnhAIr8NPzhZmEd1zQr/agBd4XUg6SuBS4HJga+XC/WeL8yBpA25TXsgdNuWF0xPKm1W7aBtOeccpvxubgEHBcuGKZsawMb+2ys6m9y9WFsDPcfqzkPQkfGWFDnpRcGtqYUHicVAwrkaaK+/gzWvBy3LBcq3yHxDBW8oNAOKiFbs4UGg+UZapu0F3KXfQ07iMxz/6eM5zSbA21i3/E7P8bfkHWZc3ovkQUf0AAAAASUVORK5CYII=" alt="clock--v1">
+                <h2>All Day</h2>
+            </div>
+        </div>
+    </section>
+
+    <div class="horizontal-line mx-12"></div>
+
+    <!-- Lower Header Part -->
+    <section class="py-5 px-12 flex justify-between text-gray-500 mb-0">
+        <div class="w-20">
+            <img src="/assets/logo.png" alt="">
+        </div>
+        <div>
+            <ul class="menu menu-horizontal text-xl gap-10">
+                <li><a>Home</a></li>
+                <li><a>About</a></li>
+                <li><a>Contact</a></li>
+              </ul>
+        </div>
+        <div>
+            <button class="btn-main" onclick="location.href='signIn.html';">Log In</button>
+            <button class="btn-main" onclick="location.href='signUp.html';">Sign Up</button>
+        </div>
+    </section>
+    
+    <section class="container mx-auto -mt-16">
+        <!-- slider -->
+        <div class="px-5 lg:px-0 mb-[100px] lg:mb-[260px] relative"> 
+            <div class="carousel w-full mt-[55px] rounded-lg relative">
+            <!-- slider 1 -->
+            <div id="slide1" class="carousel-item relative w-full">
+                <div class="hero" style="background-image: url(assets/community.jpg);">
+                <div class="hero-overlay bg-opacity-60"></div>
+                <div class="hero-content text-center text-neutral-content">
+                    <div class="max-w-[670px]">
+                    <h1 class="pt-[80px] text-white text-[60px] font-extrabold leading-[80px] mb-6">Land A Helping Hand To Those in Need</h1>
+                    <p class="text-white font-medium text-xl mb-[52px]">Empowering communities to donate, share, and receive essential resources effortlessly.</p>
+                    <button class="btn-main border-none p-[15px] text-xl font-bold mb-[210px]" onclick="location.href='signIn.html';">Join Now</button>
+                    </div>
+                </div>
+                </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide4" class="btn btn-circle">❮</a> 
+                <a href="#slide2" class="btn btn-circle">❯</a>
+                </div>
+            </div> 
+            <!-- slider 2 -->
+            <div id="slide2" class="carousel-item relative w-full">
+                <div class="hero" style="background-image: url(assets/bg_1.jpg);">
+                    <div class="hero-overlay bg-opacity-60"></div>
+                    <div class="hero-content text-center text-neutral-content">
+                        <div class="max-w-[670px]">
+                        <h1 class="pt-[80px] text-white text-[60px] font-extrabold leading-[80px] mb-6">Land A Helping Hand To Those in Need</h1>
+                        <p class="text-white font-medium text-xl mb-[52px]">Empowering communities to donate, share, and receive essential resources effortlessly.</p>
+                        <button class="btn-main border-none p-[15px] text-xl font-bold mb-[210px]">Join Now</button>
+                        </div>
+                    </div>
+                    </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide1" class="btn btn-circle">❮</a> 
+                <a href="#slide3" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <!-- slider 3 -->
+            <div id="slide3" class="carousel-item relative w-full">
+                <div class="hero" style="background-image: url(assets/1.jpg);">
+                    <div class="hero-overlay bg-opacity-60"></div>
+                    <div class="hero-content text-center text-neutral-content">
+                        <div class="max-w-[670px]">
+                        <h1 class="pt-[80px] text-white text-[60px] font-extrabold leading-[80px] mb-6">Land A Helping Hand To Those in Need</h1>
+                        <p class="text-white font-medium text-xl mb-[52px]">Empowering communities to donate, share, and receive essential resources effortlessly.</p>
+                        <button class="btn-main border-none p-[15px] text-xl font-bold mb-[210px]">Join Now</button>
+                        </div>
+                    </div>
+                    </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide2" class="btn btn-circle">❮</a> 
+                <a href="#slide4" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <!-- slider 4 -->
+            <div id="slide4" class="carousel-item relative w-full">
+                <div class="hero" style="background-image: url(assets/event-5.jpg);">
+                    <div class="hero-overlay bg-opacity-60"></div>
+                    <div class="hero-content text-center text-neutral-content">
+                        <div class="max-w-[670px]">
+                        <h1 class="pt-[80px] text-white text-[60px] font-extrabold leading-[80px] mb-6">Land A Helping Hand To Those in Need</h1>
+                        <p class="text-white font-medium text-xl mb-[52px]">Empowering communities to donate, share, and receive essential resources effortlessly.</p>
+                        <button class="btn-main border-none p-[15px] text-xl font-bold mb-[210px]">Join Now</button>
+                        </div>
+                    </div>
+                    </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide3" class="btn btn-circle">❮</a> 
+                <a href="#slide1" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <!-- slider bottom -->
+        <div class="flex justify-center rounded-lg shadow-md absolute right-[350px] top-[700px] bg-white ">
+        <ul class="flex gap-[90px] text-secondary text-xl font-medium py-[50px] px-[70px] text-black">
+            <li>
+            <div class="text-center">
+                <img src="images/don/clothing.png" alt="">
+                <p>Clothes</p>
+            </div>
+            </li>
+            <li>
+            <div class="text-center">
+                <img src="images/don/salary.png" alt="">
+                <p>Money</p>
+            </div>
+            </li>
+            <li>
+            <div class="text-center">
+                <div >
+                <img src="images/don/shopping-bag.png" alt="">
+                <p>Food</p>
+            </div>
+            </li>
+            <li>
+            <div class="text-center">
+                <div >
+                <img src="images/don/book1.png" alt="">
+                <p>Education</p>
+            </div>
+            </li>
+            <li>
+            <div class="text-center">
+                <div >
+                <img src="images/don/gadgets.png" alt="">
+                <p>Accessories</p>
+            </div>
+            </li>
+        </ul>
+        </div>
+    </section>
+    
+    <section class="genre text-black font-medium text-xl mb-[52px]">
+        <a href="">
+            <div class="genre-card-1 card">
+                <img src="assets/volunteer.PNG" alt="">
+                <p class="card-des">Become A Volunteer</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="genre-card-2 card">
+                <img src="assets/fund.png" alt="">
+                <p class="card-des">Quick Fundraise</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="genre-card-3 card">
+                <img src="assets/donation.png" alt="">
+                <p class="card-des">Start Donating</p>
+            </div>
+        </a>
+    </section>
+
+    <section class="container mx-auto mb-5">
+        <div class="side">
+            <div class="left">
+                <img src="images/side.jpg">
+            </div>
+            <div class="right">
+                <h2>HELP A CHILD TODAY</h2>
+                <p>
+                    Service to man is service to God. We cares for needy children by empowering their caregivers to do their best work, with compassion, grace, integrity and excellence. Our end goal is to support children worldwide and see every child reach the potential that God has for them.
+                </p>
+                <div class="side_btn">
+                    <a href="donate.html">JOIN US TODAY</a>
+                </div>
+            </div>
+    
+        </div>
+    </section>
+
+    <div class="container mx-auto">
+        <div class="row py-4">
+            <div class="col-2"></div>
+            <div class="col-8 text-center">
+                <h1 class="pt-[80px] text-black text-[60px] font-extrabold leading-[80px] mb-6">Our Services</h1>
+                <p class="text-black font-medium text-xl mb-[52px] w-[400px] mx-auto">How We Help You Give and Receive</b>.</p>
+            </div>
+            <div class="col-2"></div>
+        </div>
+    </div>
+
+    <section class="container mx-auto flex mb-10 justify-between">
+        <div class="max-w-[300px] service grid gap-5 rounded-lg p-[30px]">
+            <div class="">
+                <img src="assets/donate_items.jpeg" alt="" width="100px" height="80px" class="rounded-md">
+            </div>
+            <div class="">
+                <h3 class="text-black font-medium text-3xl mb-5">Donate What You Don't Need</h3>
+                <p class="text-black font-medium text-[15px]">Give a second life to your unused items. Donate clothes, furniture, books, and more to people in need and make a difference.</p>
+            </div>
+            <b><a href="#">Read More</a></b>
+        </div>
+
+
+        <div class="max-w-[300px] service grid gap-5 rounded-lg p-[30px]">
+            <div class="">
+                <img src="assets/resource_share.png" alt="" width="100px" height="80px" class="rounded-md">
+            </div>
+            <div class="">
+                <h3 class="text-black font-medium text-3xl mb-5">Request Resources</h3>
+                <p class="text-black font-medium text-[15px]">Need something? Request items like clothes, household goods, or educational supplies directly from your community.</p>
+            </div>
+            <b><a href="#">Read More</a></b>
+        </div>
+
+
+        <div class="max-w-[300px] service grid gap-5 rounded-lg p-[30px]">
+            <div class="">
+                <img src="assets/community (1).jpg" alt="" width="100px" height="80px" class="rounded-md">
+            </div>
+            <div class="">
+                <h3 class="text-black font-medium text-3xl mb-5">Community Sharing</h3>
+                <p class="text-black font-medium text-[15px]">Share tools, appliances, and resources with neighbors. Strengthen connections while reducing waste.</p>
+            </div>
+            <b><a href="#">Read More</a></b>
+        </div>
+
+
+        <div class="max-w-[300px] service grid gap-5 rounded-lg p-[30px]">
+            <div class="">
+                <img src="assets/event.jpg" alt="" width="100px" height="80px" class="rounded-md">
+            </div>
+            <div class="">
+                <h3 class="text-black font-medium text-3xl mb-5">Cherity Event Host</h3>
+                <p class="text-black font-medium text-[15px]">Host or participate in local donation and cherity events. Mobilize your community to support causes that matter.</p>
+            </div>
+            <b><a href="#">Read More</a></b>
+        </div>
+
+        
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
